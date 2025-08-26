@@ -1,4 +1,5 @@
 <div align="center">
+  <h1>Deploy Link: https://dbsmovieapp.netlify.app/</h1>
   <br />
     <a href="https://www.youtube.com/watch?v=f8Z9JyB2EIE" target="_blank">
       <img src="assets/readme/hero.webp" alt="Project Banner">
